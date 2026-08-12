@@ -1,27 +1,25 @@
-# RAG API
+RAG API
 
 FastAPI-based Document Ingestion and Conversational RAG API.
 
-## Features
+Features
 
-* PDF/TXT document upload
-* Fixed and Recursive chunking
-* Sentence Transformer embeddings
-* Qdrant vector database
-* SQLite metadata and booking storage
-* Gemini-powered RAG
-* Redis conversation memory
-* Multi-turn conversations
-* Interview booking
+- PDF/TXT document upload
+- Fixed and Recursive chunking
+- Sentence Transformer embeddings
+- Qdrant vector database
+- SQLite metadata and booking storage
+- Gemini-powered RAG
+- Redis conversation memory
+- Multi-turn conversations
+- Interview booking
 
 
 
-## Main Endpoints
+ Main Endpoints
 
-```text
 POST /upload
 GET  /search
 GET  /chat
-```
 
 The system uses Qdrant for vector search, SQLite for metadata and bookings, and Redis for conversation history.
